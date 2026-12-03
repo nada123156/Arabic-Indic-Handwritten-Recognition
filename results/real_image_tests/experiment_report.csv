@@ -1,12 +1,3 @@
-﻿image,predicted_number,predicted_digits,digits_detected,status,error,ground_truth,exact_match
-0589.jpeg,٠٥١١٠٩,"[0, 5, 1, 1, 0, 9]",6,Success,,,
-1742.jpeg,١٧٤٢,"[1, 7, 4, 2]",4,Success,,,
-175.jpeg,١٧٥,"[1, 7, 5]",3,Success,,,
-2194.jpeg,٢٠١٩٤,"[2, 0, 1, 9, 4]",5,Success,,,
-286049.jpeg,٢٨٦٠٤٩,"[2, 8, 6, 0, 4, 9]",6,Success,,,
-341.jpeg,٣٤١,"[3, 4, 1]",3,Success,,,
-457318.jpeg,٤٥٧٣١٨,"[4, 5, 7, 3, 1, 8]",6,Success,,,
-51234.jpeg,٥١٢٣٤,"[5, 1, 2, 3, 4]",5,Success,,,
-89101.jpeg,٨٩١٠١,"[8, 9, 1, 0, 1]",5,Success,,,
-902164.jpeg,٩٥٢١٦٤,"[9, 5, 2, 1, 6, 4]",6,Success,,,
-910.jpeg,٩١٠,"[9, 1, 0]",3,Success,,,
+version https://git-lfs.github.com/spec/v1
+oid sha256:5ecc52fd1bbd707f9139eba47ebd7e7d01bfc515487135b5a8ac63ab14a4f59e
+size 2740
