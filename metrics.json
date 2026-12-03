@@ -1,0 +1,25 @@
+{
+  "best_val_acc": 0.9960220994475139,
+  "test_acc": 0.9942277070063694,
+  "test_loss": 0.05132682818421133,
+  "parameters": 646522,
+  "width": 48,
+  "model_size_KB": 2544.0,
+  "training_time_sec": 556.9,
+  "epochs_run": 21,
+  "device": "cuda",
+  "inference_ms_single_digit_cpu": 5.572,
+  "inference_ms_per_digit_batch64_cpu": 2.722,
+  "per_class_acc": {
+    "0": 0.989,
+    "1": 0.994,
+    "2": 0.997,
+    "3": 0.992,
+    "4": 0.995,
+    "5": 0.9861,
+    "6": 0.995,
+    "7": 0.998,
+    "8": 0.997,
+    "9": 0.999
+  }
+}
